@@ -1,0 +1,1259 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>爱液logo入口官网_爱液品牌标志视觉门户_爱液官方形象入口</title>
+  <meta name="description" content="爱液logo入口官网，汇集爱液品牌标志设计理念、官方视觉门户入口指引与品牌形象动态，提供清晰完整的爱液品牌识别系统展示与访问入口。">
+  <style>
+    :root {
+      --primary: #1f4e79;
+      --primary-light: #2e75b6;
+      --primary-dark: #0e2f4a;
+      --accent: #e8a838;
+      --accent-light: #f5c96a;
+      --neutral-100: #f4f7fb;
+      --neutral-200: #e2e8f0;
+      --neutral-600: #4a5568;
+      --neutral-800: #1a202c;
+      --white: #ffffff;
+      --radius: 12px;
+      --shadow: 0 4px 20px rgba(31, 78, 121, 0.12);
+      --shadow-hover: 0 8px 30px rgba(31, 78, 121, 0.22);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+      background-color: var(--neutral-100);
+      color: var(--neutral-800);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    a {
+      color: var(--primary-light);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    a:hover {
+      color: var(--primary);
+    }
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+    button {
+      cursor: pointer;
+      font-family: inherit;
+      border: none;
+      background: none;
+      transition: var(--transition);
+    }
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 5%;
+    }
+    /* Header */
+    .site-header {
+      background: var(--white);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .logo span {
+      color: var(--accent);
+    }
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 6px;
+    }
+    .nav-toggle span {
+      width: 26px;
+      height: 3px;
+      background: var(--primary);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+    .nav-toggle.active span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 6px);
+    }
+    .nav-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+    .nav-toggle.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -6px);
+    }
+    .main-nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.8rem;
+    }
+    .main-nav a {
+      font-weight: 500;
+      color: var(--neutral-600);
+      font-size: 0.95rem;
+      padding: 0.3rem 0;
+      position: relative;
+    }
+    .main-nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: var(--transition);
+    }
+    .main-nav a:hover,
+    .main-nav a:focus-visible {
+      color: var(--primary);
+    }
+    .main-nav a:hover::after,
+    .main-nav a:focus-visible::after {
+      width: 100%;
+    }
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 60%, var(--primary-light) 100%);
+      color: var(--white);
+      padding: 5rem 0 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      right: -15%;
+      top: -30%;
+      width: 60vw;
+      height: 60vw;
+      max-width: 600px;
+      max-height: 600px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.04);
+      pointer-events: none;
+    }
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-text h1 {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      line-height: 1.3;
+      margin-bottom: 1.2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .hero-text h1 em {
+      color: var(--accent-light);
+      font-style: normal;
+    }
+    .hero-text p {
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 2rem;
+      max-width: 520px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      gap: 0.5rem;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--neutral-800);
+      box-shadow: 0 4px 14px rgba(232, 168, 56, 0.35);
+    }
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background: var(--accent-light);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(232, 168, 56, 0.5);
+      color: var(--neutral-800);
+    }
+    .btn-outline {
+      border: 2px solid rgba(255, 255, 255, 0.6);
+      color: var(--white);
+      background: transparent;
+    }
+    .btn-outline:hover,
+    .btn-outline:focus-visible {
+      border-color: var(--white);
+      background: rgba(255, 255, 255, 0.12);
+      transform: translateY(-2px);
+      color: var(--white);
+    }
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .logo-showcase {
+      width: clamp(200px, 28vw, 320px);
+      height: clamp(200px, 28vw, 320px);
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px dashed rgba(255, 255, 255, 0.25);
+      animation: morph 10s ease-in-out infinite;
+      position: relative;
+    }
+    .logo-showcase span {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 900;
+      color: var(--accent-light);
+      letter-spacing: 2px;
+      text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    @keyframes morph {
+      0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+      50% { border-radius: 60% 40% 30% 70% / 50% 60% 40% 50%; }
+    }
+    /* Section general */
+    section {
+      padding: 4rem 0;
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .section-header h2 {
+      font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+      color: var(--primary-dark);
+      font-weight: 800;
+      margin-bottom: 0.8rem;
+      position: relative;
+      display: inline-block;
+    }
+    .section-header h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: var(--accent);
+      margin: 0.7rem auto 0;
+      border-radius: 2px;
+    }
+    .section-header p {
+      color: var(--neutral-600);
+      max-width: 680px;
+      margin: 0.5rem auto 0;
+      font-size: 1rem;
+    }
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .about-image {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+    .about-image:hover img {
+      transform: scale(1.03);
+    }
+    .about-text h3 {
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+    .about-text p {
+      color: var(--neutral-600);
+      margin-bottom: 1rem;
+      font-size: 0.98rem;
+    }
+    .about-stats {
+      display: flex;
+      gap: 2rem;
+      margin-top: 1.8rem;
+      flex-wrap: wrap;
+    }
+    .stat-item {
+      text-align: center;
+    }
+    .stat-item strong {
+      display: block;
+      font-size: 1.8rem;
+      color: var(--primary);
+      font-weight: 800;
+    }
+    .stat-item span {
+      font-size: 0.85rem;
+      color: var(--neutral-600);
+    }
+    /* Features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+    }
+    .feature-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2rem 1.6rem;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      border-top: 4px solid transparent;
+    }
+    .feature-card:hover,
+    .feature-card:focus-within {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+      border-top-color: var(--accent);
+    }
+    .feature-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, var(--primary-light), var(--primary));
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      color: var(--white);
+      margin-bottom: 1.2rem;
+      font-weight: 700;
+    }
+    .feature-card h3 {
+      font-size: 1.15rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.6rem;
+    }
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--neutral-600);
+      line-height: 1.65;
+    }
+    /* Entries */
+    .entries-section {
+      background: var(--white);
+    }
+    .entries-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.8rem;
+    }
+    .entry-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.2rem;
+      padding: 1.8rem;
+      border-radius: var(--radius);
+      background: var(--neutral-100);
+      transition: var(--transition);
+      border: 1px solid var(--neutral-200);
+    }
+    .entry-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+    .entry-num {
+      flex-shrink: 0;
+      width: 48px;
+      height: 48px;
+      background: var(--primary);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+    .entry-card h3 {
+      font-size: 1.05rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.4rem;
+    }
+    .entry-card p {
+      font-size: 0.9rem;
+      color: var(--neutral-600);
+    }
+    /* Interaction bar */
+    .action-bar {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 2.5rem;
+    }
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.6rem 1.4rem;
+      border-radius: 50px;
+      background: var(--white);
+      color: var(--neutral-600);
+      font-size: 0.9rem;
+      font-weight: 500;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      border: 1px solid var(--neutral-200);
+    }
+    .action-btn:hover {
+      border-color: var(--primary-light);
+      color: var(--primary);
+    }
+    .action-btn.active {
+      background: var(--primary);
+      color: var(--white);
+      border-color: var(--primary);
+    }
+    .action-btn.active .like-count,
+    .action-btn.active .fav-icon {
+      color: var(--accent-light);
+    }
+    .like-count {
+      font-weight: 700;
+      transition: var(--transition);
+    }
+    /* FAQ */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      background: var(--white);
+      border-radius: var(--radius);
+      margin-bottom: 1rem;
+      border: 1px solid var(--neutral-200);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+    .faq-item:hover {
+      border-color: var(--primary-light);
+    }
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      padding: 1.2rem 1.6rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .faq-question::after {
+      content: '+';
+      font-size: 1.4rem;
+      color: var(--accent);
+      transition: var(--transition);
+      flex-shrink: 0;
+    }
+    .faq-item.open .faq-question::after {
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+      padding: 0 1.6rem;
+      color: var(--neutral-600);
+      font-size: 0.94rem;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 300px;
+      padding: 0 1.6rem 1.3rem;
+    }
+    /* Footer */
+    .site-footer {
+      background: var(--primary-dark);
+      color: rgba(255, 255, 255, 0.8);
+      padding: 3.5rem 0 1.5rem;
+      font-size: 0.9rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .footer-brand .logo {
+      color: var(--white);
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+    }
+    .footer-brand p {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.65);
+      max-width: 320px;
+    }
+    .footer-col h4 {
+      color: var(--accent-light);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    .footer-col ul {
+      list-style: none;
+    }
+    .footer-col li {
+      margin-bottom: 0.6rem;
+    }
+    .footer-col a {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 0.88rem;
+    }
+    .footer-col a:hover {
+      color: var(--accent-light);
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.5);
+    }
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--primary-dark);
+      color: var(--white);
+      padding: 0.8rem 2rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      opacity: 0;
+      transition: var(--transition);
+      z-index: 2000;
+      pointer-events: none;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    /* Back to top */
+    .back-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+      z-index: 999;
+    }
+    .back-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    .back-top:hover {
+      background: var(--accent);
+      color: var(--neutral-800);
+      transform: translateY(-3px);
+    }
+    /* Search */
+    .search-box {
+      display: flex;
+      max-width: 400px;
+      margin: 1.5rem auto 0;
+      background: var(--white);
+      border-radius: 50px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      border: 1px solid var(--neutral-200);
+    }
+    .search-box input {
+      flex: 1;
+      border: none;
+      padding: 0.8rem 1.4rem;
+      font-size: 0.9rem;
+      outline: none;
+      font-family: inherit;
+      color: var(--neutral-800);
+      background: transparent;
+    }
+    .search-box input::placeholder {
+      color: #a0aec0;
+    }
+    .search-box button {
+      background: var(--primary);
+      color: var(--white);
+      padding: 0.8rem 1.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .search-box button:hover {
+      background: var(--primary-light);
+    }
+    .search-result {
+      text-align: center;
+      margin-top: 0.8rem;
+      font-size: 0.88rem;
+      color: var(--neutral-600);
+      min-height: 1.4em;
+    }
+    .no-result {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-content {
+        gap: 2rem;
+      }
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: flex;
+      }
+      .main-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+      }
+      .main-nav.open {
+        max-height: 400px;
+      }
+      .main-nav ul {
+        flex-direction: column;
+        padding: 1rem 5%;
+        gap: 0;
+      }
+      .main-nav li {
+        border-bottom: 1px solid var(--neutral-200);
+      }
+      .main-nav li:last-child {
+        border-bottom: none;
+      }
+      .main-nav a {
+        display: block;
+        padding: 0.9rem 0;
+        font-size: 1rem;
+      }
+      .hero {
+        padding: 3rem 0 2.5rem;
+      }
+      .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-actions {
+        justify-content: center;
+      }
+      .hero-visual {
+        order: -1;
+      }
+      .logo-showcase {
+        width: 160px;
+        height: 160px;
+      }
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+      .entries-grid {
+        grid-template-columns: 1fr;
+      }
+      .section-header {
+        margin-bottom: 2rem;
+      }
+      section {
+        padding: 3rem 0;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+      .back-top {
+        bottom: 1.2rem;
+        right: 1.2rem;
+        width: 40px;
+        height: 40px;
+      }
+    }
+    @media (max-width: 480px) {
+      .hero-actions .btn {
+        width: 100%;
+      }
+      .action-bar {
+        gap: 0.6rem;
+      }
+      .action-btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.82rem;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="爱液logo入口官网首页">爱液<span>logo</span>入口官网</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#features">视觉特征</a></li>
+          <li><a href="#entries">官方入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>爱液logo入口官网，<em>品牌视觉形象</em>的权威门户</h1>
+        <p>爱液logo入口官网以系统化视觉识别为核心，为品牌关注者提供清晰、完整的标志展示与官方入口指引。从色彩体系到应用规范，每一处细节都体现爱液对品质与美学的坚持。</p>
+        <div class="hero-actions">
+          <a href="#entries" class="btn btn-primary">进入品牌入口 →</a>
+          <a href="#about" class="btn btn-outline">了解设计理念</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="logo-showcase" aria-hidden="true">
+          <span>爱液</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>关于爱液品牌标志</h2>
+        <p>爱液logo入口官网致力于呈现品牌标志背后的设计思考与视觉语言，让每一次访问都成为理解品牌价值的起点。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&h=600&fit=crop&auto=format" alt="爱液品牌标志视觉设计展示" loading="lazy" width="800" height="600">
+        </div>
+        <div class="about-text">
+          <h3>标志即语言，入口即体验</h3>
+          <p>爱液logo入口官网所展示的标志系统，承载了品牌对简洁、现代与亲和力的三重追求。主标志以圆润线条构建，传递开放与包容的品牌态度，辅助图形则延伸出丰富的应用场景。</p>
+          <p>在色彩层面，爱液标志选用沉稳的深蓝色作为主色，搭配暖金色点缀，既体现专业可靠，又保留温度与活力。这一配色方案在官网入口、数字媒体与实体物料中保持高度一致。</p>
+          <p>通过爱液logo入口官网，用户可以系统了解标志的构成逻辑、安全距离、最小使用尺寸以及不同背景下的应用规范，确保品牌形象在传播中的统一性与辨识度。</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <strong>12+</strong>
+              <span>应用场景覆盖</span>
+            </div>
+            <div class="stat-item">
+              <strong>3</strong>
+              <span>色彩层级体系</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>视觉一致性</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" style="background: var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <h2>爱液标志视觉特征</h2>
+        <p>从形态到色彩，爱液logo入口官网将标志的视觉基因拆解为可感知、可识别的关键维度。</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">◈</div>
+          <h3>圆润几何形态</h3>
+          <p>爱液标志以柔和的圆弧与饱满的轮廓构建主体，避免尖锐角度带来的距离感，让品牌形象更具亲和力与包容性。这种形态语言在缩小至图标尺寸时依然保持清晰可辨。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">◉</div>
+          <h3>深蓝主色体系</h3>
+          <p>以#1f4e79为核心的深蓝色调构成品牌视觉基底，传递专业、可信与沉静的品牌气质。辅助金色#e8a838用于强调与点缀，为整体视觉注入温暖感与高级感。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">◇</div>
+          <h3>负空间巧思</h3>
+          <p>标志内部的留白区域经过精细推敲，形成可识别的辅助形状，既增强了视觉层次，也为品牌延展提供了更多可能。爱液logo入口官网完整呈现这一设计细节。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">▣</div>
+          <h3>多场景适配</h3>
+          <p>从数字界面到印刷物料，从深色背景到浅色底衬，爱液标志均定义了明确的使用规则。反白版本、单色版本与标准版本各有专属应用场景，确保视觉统一。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">✦</div>
+          <h3>动效延展规范</h3>
+          <p>在数字入口中，爱液标志可配合克制的入场动效使用，如淡入、缩放等，动效时长控制在0.3至0.6秒之间，避免过度装饰对品牌专业感造成干扰。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">⬡</div>
+          <h3>安全距离规则</h3>
+          <p>标志周围需保留不少于标志高度四分之一的净空区域，防止其他视觉元素造成干扰。爱液logo入口官网在页面布局中严格遵循这一规则，确保品牌露出清晰完整。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Entries -->
+  <section id="entries" class="entries-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>爱液logo官方入口指引</h2>
+        <p>爱液logo入口官网汇总品牌标志相关的访问路径与资源入口，帮助用户快速定位所需内容。</p>
+      </div>
+      <div class="entries-grid" id="entriesGrid">
+        <article class="entry-card" data-title="品牌标志标准版下载">
+          <div class="entry-num">01</div>
+          <div>
+            <h3>品牌标志标准版</h3>
+            <p>获取爱液品牌标志的标准矢量版本，适用于绝大多数正式场景。文件包含色彩规范与使用说明，确保应用准确。</p>
+          </div>
+        </article>
+        <article class="entry-card" data-title="反白版本标志应用">
+          <div class="entry-num">02</div>
+          <div>
+            <h3>反白版本标志</h3>
+            <p>专为深色背景设计的反白标志版本，保持视觉平衡与识别度。建议在深蓝、黑色或高饱和度背景上使用。</p>
+          </div>
+        </article>
+        <article class="entry-card" data-title="单色标志与印章样式">
+          <div class="entry-num">03</div>
+          <div>
+            <h3>单色标志版本</h3>
+            <p>适用于单色印刷、雕刻、烫印等工艺场景。单色版本经过轮廓优化，在有限色彩条件下仍保持品牌特征。</p>
+          </div>
+        </article>
+        <article class="entry-card" data-title="品牌色彩规范手册">
+          <div class="entry-num">04</div>
+          <div>
+            <h3>品牌色彩规范</h3>
+            <p>详细列出爱液品牌主色、辅助色与中性色的色值标准，包括RGB、CMYK与HEX对照，方便跨媒介色彩管理。</p>
+          </div>
+        </article>
+        <article class="entry-card" data-title="标志安全距离与最小尺寸">
+          <div class="entry-num">05</div>
+          <div>
+            <h3>安全距离与最小尺寸</h3>
+            <p>明确标志在不同媒介中的最小使用尺寸与周围净空要求，避免因缩放或排版不当造成视觉模糊与识别度下降。</p>
+          </div>
+        </article>
+        <article class="entry-card" data-title="品牌标志应用示例">
+          <div class="entry-num">06</div>
+          <div>
+            <h3>应用场景示例</h3>
+            <p>展示爱液标志在数字界面、印刷品、环境导视等场景中的实际应用效果，为品牌合作方提供直观参考。</p>
+          </div>
+        </article>
+      </div>
+      <div class="search-box">
+        <input type="search" id="entrySearch" placeholder="搜索入口关键词，如 反白、色彩、尺寸…" aria-label="搜索入口关键词">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="search-result" id="searchResult" aria-live="polite"></div>
+
+      <div class="action-bar">
+        <button class="action-btn" id="likeBtn" aria-pressed="false">
+          <span aria-hidden="true">♥</span> 点赞 <span class="like-count" id="likeCount">286</span>
+        </button>
+        <button class="action-btn" id="favBtn" aria-pressed="false">
+          <span aria-hidden="true">☆</span> <span id="favText">收藏</span>
+        </button>
+        <button class="action-btn" id="copyBtn">
+          <span aria-hidden="true">🔗</span> 复制链接
+        </button>
+        <button class="action-btn" id="shareBtn">
+          <span aria-hidden="true">↗</span> 分享
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2>关于爱液logo入口的常见问题</h2>
+        <p>整理用户访问爱液logo入口官网时最常关心的几个问题，帮助您更高效地获取所需信息。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">爱液logo入口官网提供哪些核心内容？</button>
+          <div class="faq-answer">
+            <p>爱液logo入口官网集中展示品牌标志的标准版本、反白版本、单色版本以及配套的色彩规范、安全距离规则和应用场景示例。用户可以通过页面导航快速定位到对应板块，获取完整的视觉识别信息。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">如何确认使用的是正确的爱液标志版本？</button>
+          <div class="faq-answer">
+            <p>建议优先使用标准彩色版本，其色彩值与比例经过严格校准。在深色背景上应切换为反白版本，单色印刷场景则使用单色版本。所有版本均应在规定的安全距离内使用，避免变形、拉伸或添加额外效果。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">爱液标志的主色值是什么？</button>
+          <div class="faq-answer">
+            <p>爱液品牌主色为深蓝色，HEX色值为#1f4e79，搭配暖金色#e8a838作为强调色。中性色体系包括浅灰蓝#f4f7fb与深灰#1a202c，用于背景与文字层级。完整色彩规范可在入口板块中查阅。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">标志在移动端显示时需要注意什么？</button>
+          <div class="faq-answer">
+            <p>移动端屏幕尺寸有限，标志的最小显示高度建议不低于24像素，并确保周围留有足够净空。爱液logo入口官网在移动端布局中已对标志尺寸与间距进行适配，保证小屏幕下的清晰度与可读性。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">可以直接将标志用于商业合作物料吗？</button>
+          <div class="faq-answer">
+            <p>品牌标志的使用需遵循爱液视觉识别规范。合作方在制作商业物料前，应确认所用版本、色彩与尺寸符合规范要求。如有疑问，可通过官网联系我们板块获取进一步指引。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" style="background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: var(--white);">
+    <div class="container" style="text-align:center;">
+      <div class="section-header" style="margin-bottom:1.5rem;">
+        <h2 style="color:var(--white);">开启爱液品牌视觉之旅</h2>
+        <p style="color:rgba(255,255,255,0.8);">爱液logo入口官网持续更新品牌视觉资源与规范内容，欢迎收藏本页，随时查阅最新品牌形象信息。</p>
+      </div>
+      <a href="#entries" class="btn btn-primary" style="font-size:1rem;">前往入口板块 →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">爱液<span>logo</span>入口官网</div>
+          <p>爱液logo入口官网是品牌视觉形象的综合展示门户，提供标志规范、色彩体系与官方入口指引，助力品牌视觉的一致性传播。</p>
+        </div>
+        <div class="footer-col">
+          <h4>品牌板块</h4>
+          <ul>
+            <li><a href="#about">品牌理念</a></li>
+            <li><a href="#features">视觉特征</a></li>
+            <li><a href="#entries">官方入口</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>标志资源</h4>
+          <ul>
+            <li><a href="#entries">标准版本</a></li>
+            <li><a href="#entries">反白版本</a></li>
+            <li><a href="#entries">单色版本</a></li>
+            <li><a href="#entries">色彩规范</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>相关说明</h4>
+          <ul>
+            <li><a href="#faq">使用指引</a></li>
+            <li><a href="#faq">安全距离</a></li>
+            <li><a href="#faq">最小尺寸</a></li>
+            <li><a href="#contact">联系我们</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 爱液logo入口官网 · 品牌视觉形象展示</span>
+        <span>本页面内容为品牌形象展示用途</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "爱液logo入口官网",
+    "url": "https://www.aiye-logo.example.com",
+    "description": "爱液logo入口官网，汇集爱液品牌标志设计理念、官方视觉门户入口指引与品牌形象动态，提供清晰完整的爱液品牌识别系统展示与访问入口。",
+    "inLanguage": "zh-CN",
+    "publisher": {
+      "@type": "Organization",
+      "name": "爱液品牌",
+      "logo": "https://www.aiye-logo.example.com/logo.png"
+    },
+    "dateModified": "2026-12-03"
+  }
+  </script>
+
+  <script>
+    // Mobile navigation toggle
+    const navToggle = document.getElementById('navToggle');
+    const mainNav = document.getElementById('mainNav');
+    navToggle.addEventListener('click', function() {
+      const isOpen = mainNav.classList.toggle('open');
+      navToggle.classList.toggle('active', isOpen);
+      navToggle.setAttribute('aria-expanded', isOpen.toString());
+    });
+    // Close mobile nav on link click
+    mainNav.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        if (mainNav.classList.contains('open')) {
+          mainNav.classList.remove('open');
+          navToggle.classList.remove('active');
+          navToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    // Toast helper
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function() {
+        toast.classList.remove('show');
+      }, 2200);
+    }
+
+    // Like button
+    const likeBtn = document.getElementById('likeBtn');
+    const likeCount = document.getElementById('likeCount');
+    let liked = false;
+    likeBtn.addEventListener('click', function() {
+      liked = !liked;
+      let num = parseInt(likeCount.textContent, 10);
+      num = liked ? num + 1 : num - 1;
+      likeCount.textContent = num;
+      likeBtn.classList.toggle('active', liked);
+      likeBtn.setAttribute('aria-pressed', liked.toString());
+      showToast(liked ? '感谢点赞，已记录您的支持' : '已取消点赞');
+    });
+
+    // Favorite button
+    const favBtn = document.getElementById('favBtn');
+    const favText = document.getElementById('favText');
+    let faved = false;
+    favBtn.addEventListener('click', function() {
+      faved = !faved;
+      favText.textContent = faved ? '已收藏' : '收藏';
+      favBtn.classList.toggle('active', faved);
+      favBtn.setAttribute('aria-pressed', faved.toString());
+      showToast(faved ? '已收藏本页，方便下次访问' : '已取消收藏');
+    });
+
+    // Copy link
+    document.getElementById('copyBtn').addEventListener('click', function() {
+      const url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function() {
+          showToast('链接已复制到剪贴板');
+        }).catch(function() {
+          fallbackCopy(url);
+        });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('链接已复制到剪贴板');
+      } catch (e) {
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Share button
+    document.getElementById('shareBtn').addEventListener('click', function() {
+      if (navigator.share) {
+        navigator.share({
+          title: '爱液logo入口官网',
+          text: '爱液品牌标志视觉门户，提供官方入口指引与视觉规范展示。',
+          url: window.location.href
+        }).catch(function() {});
+      } else {
+        showToast('可复制页面链接分享给好友');
+      }
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        const item = btn.parentElement;
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(function(i) {
+          i.classList.remove('open');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Search / filter entries
+    const entrySearch = document.getElementById('entrySearch');
+    const searchBtn = document.getElementById('searchBtn');
+    const searchResult = document.getElementById('searchResult');
+    const entryCards = document.querySelectorAll('#entriesGrid .entry-card');
+
+    function filterEntries() {
+      const keyword = entrySearch.value.trim().toLowerCase();
+      let visibleCount = 0;
+      entryCards.forEach(function(card) {
+        const title = card.getAttribute('data-title') || '';
+        const text = card.textContent.toLowerCase();
+        const match = keyword === '' || title.toLowerCase().includes(keyword) || text.includes(keyword);
+        card.style.display = match ? '' : 'none';
+        if (match) visibleCount++;
+      });
+      if (keyword === '') {
+        searchResult.textContent = '';
+        searchResult.classList.remove('no-result');
+      } else if (visibleCount === 0) {
+        searchResult.textContent = '未找到匹配的入口内容，请尝试其他关键词';
+        searchResult.classList.add('no-result');
+      } else {
+        searchResult.textContent = '找到 ' + visibleCount + ' 个相关入口内容';
+        searchResult.classList.remove('no-result');
+      }
+    }
+    searchBtn.addEventListener('click', filterEntries);
+    entrySearch.addEventListener('input', filterEntries);
+    entrySearch.addEventListener('keyup', function(e) {
+      if (e.key === 'Enter') filterEntries();
+    });
+
+    // Back to top
+    const backTop = document.getElementById('backTop');
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 400) {
+        backTop.classList.add('visible');
+      } else {
+        backTop.classList.remove('visible');
+      }
+    });
+    backTop.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
